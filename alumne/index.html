@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El meu estat — GestioHotels</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <style>
+        :root {
+            --fons: #f6f3ec; --panell: #ffffff; --principal: #1e3a5f;
+            --principal-clar: #2f5680; --dorat: #c8a45c; --text: #26303a;
+            --text-clar: #6b7783; --borda: #e4ded2; --ok: #1e7d4f;
+            --err: #b3382f; --ombra: 0 6px 24px rgba(30, 58, 95, 0.08);
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; background: var(--fons); color: var(--text); line-height: 1.5; }
+        .capcalera { background: linear-gradient(135deg, var(--principal), var(--principal-clar)); color: #fff; padding: 2rem 1.5rem; text-align: center; border-bottom: 4px solid var(--dorat); }
+        .capcalera h1 { margin: 0 0 0.3rem; font-size: 1.7rem; }
+        .capcalera p { margin: 0; opacity: 0.85; }
+        main { max-width: 780px; margin: 0 auto; padding: 1.6rem 1.2rem 3rem; }
+        .panell { background: var(--panell); border-radius: 12px; padding: 1.5rem; box-shadow: var(--ombra); margin-bottom: 1.2rem; }
+        h2 { margin: 0 0 0.8rem; font-size: 1.1rem; color: var(--principal); }
+        .cerca { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+        input {
+            flex: 1; min-width: 200px; padding: 0.6rem 0.9rem; border: 1px solid var(--borda);
+            border-radius: 8px; font-size: 1rem; font-family: inherit;
+        }
+        input:focus { outline: 2px solid var(--principal-clar); outline-offset: 1px; }
+        .boto { background: var(--principal); border: 1px solid var(--principal); color: #fff; padding: 0.6rem 1.2rem; border-radius: 8px; font-size: 0.95rem; font-weight: 600; cursor: pointer; }
+        .boto:hover { background: var(--principal-clar); }
+        .boto:disabled { opacity: 0.6; cursor: wait; }
+        .estat { display: inline-block; padding: 0.25rem 0.9rem; border-radius: 999px; font-size: 0.95rem; font-weight: 700; }
+        .estat.passen { background: #e5f4ec; color: var(--ok); }
+        .estat.fallen { background: #fdf0ef; color: var(--err); }
+        .estat.en-curs { background: #fdf6e3; color: #96751a; }
+        .estat.sense-execucions, .estat.error { background: #eef1f4; color: var(--text-clar); }
+        .gran { font-size: 1.5rem; }
+        .dades { display: grid; grid-template-columns: 190px 1fr; gap: 0.5rem 1rem; margin-top: 1.2rem; font-size: 0.95rem; }
+        .dades .etiqueta { color: var(--text-clar); font-weight: 600; }
+        .missatge { padding: 0.9rem 1rem; border-radius: 8px; background: #fdf6e3; color: #7a5f13; font-size: 0.94rem; margin-top: 1rem; }
+        .missatge.info { background: #f2f6fb; color: var(--principal); }
+        ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+        li { margin-bottom: 0.4rem; }
+        a { color: var(--principal-clar); }
+        .peu { text-align: center; padding: 1.4rem; color: var(--text-clar); font-size: 0.84rem; border-top: 1px solid var(--borda); margin-top: 2rem; }
+        code { background: rgba(30,58,95,0.08); padding: 0.1em 0.4em; border-radius: 4px; }
+        @media (max-width: 560px) { .dades { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header class="capcalera">
+        <h1>🎓 El meu estat — GestioHotels</h1>
+        <p>Estat de les proves automàtiques del teu exercici de programació</p>
+    </header>
+
+    <main>
+        <section class="panell">
+            <h2>Introdueix el teu usuari de GitHub</h2>
+            <div class="cerca">
+                <input type="text" id="usuari" placeholder="p. ex. Mara1978-val" autocomplete="username" spellcheck="false">
+                <button class="boto" id="botoCercar" type="button">Consultar</button>
+            </div>
+            <p class="missatge info">Pots afegir <code>?usuari=el-teu-usuari</code> a l'adreça per desar l'enllaç directe al teu estat.</p>
+        </section>
+
+        <section class="panell" id="resultat" hidden>
+            <h2 id="titolResultat"></h2>
+            <span class="estat gran" id="estat"></span>
+            <div class="dades" id="dades"></div>
+        </section>
+
+        <section class="panell" id="senseDades" hidden>
+            <h2>No hem trobat el teu repositori</h2>
+            <p class="missatge">
+                Comprova que has escrit bé el teu usuari de GitHub i que has fet <strong>Fork</strong> del repositori model
+                i has pujat (<code>git push</code>) el teu codi. Les dades s'actualitzen cada hora; també pots
+                veure-les immediatament a la pestanya <strong>Actions</strong> del teu fork.
+            </p>
+        </section>
+
+        <section class="panell">
+            <h2>Què fer si les proves fallen? 🤔</h2>
+            <ul>
+                <li>Obre la pestanya <strong>Actions</strong> del teu repositori i clica l'execució vermella.</li>
+                <li>Obre <strong>Executa les proves automàtiques</strong> per veure quina prova ha fallat i per què.</li>
+                <li>Prova localment amb <code>java tests/Proves.java</code> des de l'arrel del repositori.</li>
+                <li>Corregeix el codi, fes <code>git commit</code> i <code>git push</code>: les proves es tornen a executar.</li>
+                <li>Si encara tens dubtes, consulta l'enunciat al <a href="../README.md">README del projecte</a>.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="peu">
+        <p>GestioHotels · Ets professor? <a href="../panell/">Obre el panell del professor</a></p>
+    </footer>
+
+    <script>
+        const ETIQUETES = {
+            'passen': '✅ Passen totes les proves',
+            'fallen': '❌ Algunes proves fallen',
+            'en-curs': '⏳ Proves en curs',
+            'sense-execucions': '⬜ Encara sense execucions',
+            'error': '⚠️ Error en consultar les dades',
+        };
+
+        function esc(text) {
+            const div = document.createElement('div');
+            div.textContent = text ?? '';
+            return div.innerHTML;
+        }
+
+        function dataCurta(iso) {
+            if (!iso) return '—';
+            return new Date(iso).toLocaleString('ca-ES', { day: '2-digit', month: '2-digit', year: '2-digit', hour: '2-digit', minute: '2-digit' });
+        }
+
+        function mostrar(alumne) {
+            const resultat = document.getElementById('resultat');
+            const senseDades = document.getElementById('senseDades');
+            senseDades.hidden = true;
+
+            if (!alumne) {
+                resultat.hidden = true;
+                senseDades.hidden = false;
+                return;
+            }
+
+            resultat.hidden = false;
+            document.getElementById('titolResultat').textContent = 'Resultat de @' + alumne.usuari;
+            const badge = document.getElementById('estat');
+            badge.className = 'estat gran ' + alumne.estat;
+            badge.textContent = ETIQUETES[alumne.estat] || alumne.estat;
+
+            const exec = alumne.execucio;
+            document.getElementById('dades').innerHTML = `
+                <span class="etiqueta">Repositori</span>
+                <span><a href="${esc(alumne.url)}" target="_blank" rel="noopener">${esc(alumne.url)}</a></span>
+                <span class="etiqueta">Últim push</span>
+                <span>${esc(dataCurta(alumne.push))}</span>
+                <span class="etiqueta">Últim commit</span>
+                <span>${alumne.commit ? esc(alumne.commit.missatge) : '—'}</span>
+                <span class="etiqueta">Execució</span>
+                <span>${exec ? '<a href="' + esc(exec.url) + '" target="_blank" rel="noopener">Veure resultat detallat a Actions ↗</a>' : '—'}</span>
+                <span class="etiqueta">Actualitzat</span>
+                <span>${esc(dataCurta(exec ? exec.data : alumne.push))}</span>`;
+        }
+
+        async function consultar() {
+            const usuari = document.getElementById('usuari').value.trim();
+            if (!usuari) return;
+            localStorage.setItem('gestiohotels-usuari', usuari);
+            history.replaceState(null, '', '?usuari=' + encodeURIComponent(usuari));
+
+            const boto = document.getElementById('botoCercar');
+            boto.disabled = true;
+            try {
+                const res = await fetch('../panell/dades.json?t=' + Date.now());
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                const dades = await res.json();
+                const trobat = (dades.alumnes || []).find(a => a.usuari.toLowerCase() === usuari.toLowerCase());
+                mostrar(trobat || null);
+            } catch (e) {
+                document.getElementById('dades').innerHTML = '<span class="missatge">No s\'han pogut carregar les dades: ' + esc(e.message) + '</span>';
+                document.getElementById('resultat').hidden = false;
+            } finally {
+                boto.disabled = false;
+            }
+        }
+
+        document.getElementById('botoCercar').addEventListener('click', consultar);
+        document.getElementById('usuari').addEventListener('keydown', e => { if (e.key === 'Enter') consultar(); });
+
+        const parametre = new URLSearchParams(location.search).get('usuari');
+        const desat = localStorage.getItem('gestiohotels-usuari');
+        const usuariInicial = parametre || desat;
+        if (usuariInicial) {
+            document.getElementById('usuari').value = usuariInicial;
+            consultar();
+        }
+    </script>
+</body>
+</html>

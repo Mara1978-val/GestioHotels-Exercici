@@ -2,11 +2,60 @@
 <html lang="ca">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=panell/">
-    <title>Panell — GestioHotels</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GestioHotels — Exercici de programació</title>
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <style>
+        :root {
+            --fons: #f6f3ec; --panell: #ffffff; --principal: #1e3a5f;
+            --principal-clar: #2f5680; --dorat: #c8a45c; --text: #26303a;
+            --text-clar: #6b7783; --borda: #e4ded2; --ombra: 0 6px 24px rgba(30, 58, 95, 0.08);
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; background: var(--fons); color: var(--text); line-height: 1.5; }
+        .capcalera { background: linear-gradient(135deg, var(--principal), var(--principal-clar)); color: #fff; padding: 2.4rem 1.5rem; text-align: center; border-bottom: 4px solid var(--dorat); }
+        .capcalera h1 { margin: 0 0 0.3rem; font-size: 2rem; }
+        .capcalera p { margin: 0; opacity: 0.85; }
+        main { max-width: 900px; margin: 0 auto; padding: 2rem 1.2rem 3rem; }
+        .targetes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; }
+        .targeta { background: var(--panell); border-radius: 12px; padding: 1.6rem; box-shadow: var(--ombra); border-top: 4px solid var(--dorat); text-decoration: none; color: inherit; display: block; transition: transform 0.15s, box-shadow 0.15s; }
+        .targeta:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(30, 58, 95, 0.14); }
+        .targeta .icona { font-size: 2.2rem; }
+        .targeta h2 { margin: 0.6rem 0 0.4rem; font-size: 1.2rem; color: var(--principal); }
+        .targeta p { margin: 0; font-size: 0.94rem; color: var(--text-clar); }
+        .enllaç { display: inline-block; margin-top: 1rem; color: var(--principal-clar); font-weight: 600; }
+        .peu { text-align: center; padding: 1.4rem; color: var(--text-clar); font-size: 0.84rem; border-top: 1px solid var(--borda); margin-top: 2rem; }
+        a { color: var(--principal-clar); }
+    </style>
 </head>
 <body>
-    <p>Redirigint al <a href="panell/">panell del professor</a>…</p>
+    <header class="capcalera">
+        <h1>🏨 GestioHotels</h1>
+        <p>Exercici de programació · Mòdul de Programació · DAM</p>
+    </header>
+
+    <main>
+        <div class="targetes">
+            <a class="targeta" href="alumne/">
+                <div class="icona">🎓</div>
+                <h2>Sóc alumne</h2>
+                <p>Consulta l'estat de les teves proves automàtiques i què fer si alguna falla.</p>
+                <span class="enllaç">Obre el meu estat →</span>
+            </a>
+            <a class="targeta" href="panell/">
+                <div class="icona">📋</div>
+                <h2>Sóc professor</h2>
+                <p>Panell de control: estat de les proves de tot l'alumnat i enllaç a cada repositori.</p>
+                <span class="enllaç">Obre el panell →</span>
+            </a>
+        </div>
+        <p class="missatge" style="margin-top:1.6rem;font-size:0.9rem;color:var(--text-clar);text-align:center">
+            Repositori model i enunciat: <a href="https://github.com/Mara1978-val/GestioHotels-Exercici" target="_blank" rel="noopener">github.com/Mara1978-val/GestioHotels-Exercici</a>
+        </p>
+    </main>
+
+    <footer class="peu">
+        <p>Les dades dels panells s'actualitzen cada hora mitjançant GitHub Actions.</p>
+    </footer>
 </body>
 </html>
