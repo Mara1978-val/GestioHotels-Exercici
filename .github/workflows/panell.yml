@@ -1,0 +1,43 @@
+# Recull l'estat de tots els forks (alumnes) i el desa a panell/dades.json
+# perquè el panell del professor el pugui mostrar.
+name: Actualitza panell
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+jobs:
+  actualitza:
+    # Només al repositori model (mai als forks dels alumnes)
+    if: github.repository == 'Mara1978-val/GestioHotels-Exercici'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Obtén el codi
+        uses: actions/checkout@v4
+
+      - name: Configura Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Recull l'estat dels alumnes
+        run: node panell/actualitzar.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PANEL_OWNER: ${{ github.repository_owner }}
+          PANEL_REPO: ${{ github.event.repository.name }}
+
+      - name: Desa els canvis
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add panell/dades.json
+          if git diff --cached --quiet; then
+            echo "Sense canvis"
+          else
+            git commit -m "Actualitza el panell [skip ci]"
+            git push
+          fi

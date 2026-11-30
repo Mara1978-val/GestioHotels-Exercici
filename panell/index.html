@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panell del professor — GestioHotels</title>
+    <style>
+        :root {
+            --fons: #f6f3ec; --panell: #ffffff; --principal: #1e3a5f;
+            --principal-clar: #2f5680; --dorat: #c8a45c; --text: #26303a;
+            --text-clar: #6b7783; --borda: #e4ded2; --ok: #1e7d4f;
+            --err: #b3382f; --ombra: 0 6px 24px rgba(30, 58, 95, 0.08);
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; background: var(--fons); color: var(--text); line-height: 1.5; }
+        .capcalera { background: linear-gradient(135deg, var(--principal), var(--principal-clar)); color: #fff; padding: 2rem 1.5rem; text-align: center; border-bottom: 4px solid var(--dorat); }
+        .capcalera h1 { margin: 0 0 0.3rem; font-size: 1.7rem; }
+        .capcalera p { margin: 0; opacity: 0.85; }
+        main { max-width: 1080px; margin: 0 auto; padding: 1.6rem 1.2rem 3rem; }
+        .resum { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1rem; margin-bottom: 1.4rem; }
+        .targeta { background: var(--panell); border-radius: 12px; padding: 1rem 1.2rem; box-shadow: var(--ombra); border-top: 4px solid var(--dorat); text-align: center; }
+        .targeta b { display: block; font-size: 1.9rem; color: var(--principal); }
+        .targeta span { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.6px; color: var(--text-clar); }
+        .panell { background: var(--panell); border-radius: 12px; padding: 1.4rem; box-shadow: var(--ombra); }
+        .capcalera-taula { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
+        .capcalera-taula h2 { margin: 0; font-size: 1.1rem; color: var(--principal); }
+        .boto { background: var(--principal); border: 1px solid var(--principal); color: #fff; padding: 0.5rem 1.1rem; border-radius: 8px; font-size: 0.9rem; font-weight: 600; cursor: pointer; }
+        .boto:hover { background: var(--principal-clar); }
+        .boto:disabled { opacity: 0.6; cursor: wait; }
+        .contingut-taula { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+        th, td { text-align: left; padding: 0.65rem 0.8rem; border-bottom: 1px solid var(--borda); }
+        th { background: #f2f6fb; color: var(--principal); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; }
+        tbody tr:hover { background: #faf9f5; }
+        a { color: var(--principal-clar); }
+        .estat { display: inline-block; padding: 0.15rem 0.7rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+        .estat.passen { background: #e5f4ec; color: var(--ok); }
+        .estat.fallen { background: #fdf0ef; color: var(--err); }
+        .estat.en-curs { background: #fdf6e3; color: #96751a; }
+        .estat.sense-execucions, .estat.error { background: #eef1f4; color: var(--text-clar); }
+        .buida { text-align: center; color: var(--text-clar); padding: 1.6rem 0; font-style: italic; }
+        .avis { font-size: 0.85rem; color: var(--text-clar); margin-top: 1.2rem; line-height: 1.6; }
+        .peu { text-align: center; padding: 1.4rem; color: var(--text-clar); font-size: 0.84rem; border-top: 1px solid var(--borda); margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <header class="capcalera">
+        <h1>📋 Panell del professor</h1>
+        <p>Gestió de Reserves d'Hotel — estat de les proves automàtiques de cada alumne</p>
+    </header>
+
+    <main>
+        <section class="resum" id="resum"></section>
+        <section class="panell">
+            <div class="capcalera-taula">
+                <h2 id="titol">Alumnes</h2>
+                <button class="boto" id="botoRefrescar" type="button">↻ Actualitzar</button>
+            </div>
+            <div class="contingut-taula">
+                <table id="taula" hidden>
+                    <thead>
+                        <tr><th>Alumne</th><th>Última activitat</th><th>Últim commit</th><th>Proves</th><th></th></tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+                <p class="buida" id="buida">Carregant dades…</p>
+            </div>
+        </section>
+        <p class="avis" id="avis"></p>
+    </main>
+
+    <footer class="peu">
+        <p>Les dades s'actualitzen cada hora automàticament. Per fer-ho ara:
+        repositori model → pestanya <strong>Actions</strong> → <strong>Actualitza panell</strong> → <strong>Run workflow</strong>.</p>
+    </footer>
+
+    <script>
+        const ETIQUETES = {
+            'passen': '✅ Passen', 'fallen': '❌ Fallen', 'en-curs': '⏳ En curs',
+            'sense-execucions': '⬜ Sense execucions', 'error': '⚠️ Error',
+        };
+
+        function dataCurta(iso) {
+            if (!iso) return '—';
+            return new Date(iso).toLocaleString('ca-ES', { day: '2-digit', month: '2-digit', year: '2-digit', hour: '2-digit', minute: '2-digit' });
+        }
+
+        function esc(text) {
+            const div = document.createElement('div');
+            div.textContent = text ?? '';
+            return div.innerHTML;
+        }
+
+        async function carregar() {
+            const boto = document.getElementById('botoRefrescar');
+            boto.disabled = true;
+            try {
+                const res = await fetch('dades.json?t=' + Date.now());
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                const dades = await res.json();
+                renderitzar(dades);
+                document.getElementById('avis').innerHTML =
+                    'Dades actualitzades: <strong>' + (dades.actualitzat ? dataCurta(dades.actualitzat) : 'encara no') + '</strong>.';
+            } catch (e) {
+                document.getElementById('buida').textContent = 'No s\'han pogut carregar les dades (' + esc(e.message) + ').';
+            } finally {
+                boto.disabled = false;
+            }
+        }
+
+        function renderitzar(dades) {
+            const alumnes = dades.alumnes || [];
+            const c = { total: alumnes.length, passen: 0, fallen: 0, pendents: 0 };
+            for (const a of alumnes) {
+                if (a.estat === 'passen') c.passen++;
+                else if (a.estat === 'fallen') c.fallen++;
+                else c.pendents++;
+            }
+            document.getElementById('resum').innerHTML = `
+                <div class="targeta"><b>${c.total}</b><span>Alumnes</span></div>
+                <div class="targeta"><b style="color:var(--ok)">${c.passen}</b><span>Proves passades</span></div>
+                <div class="targeta"><b style="color:var(--err)">${c.fallen}</b><span>Proves fallades</span></div>
+                <div class="targeta"><b>${c.pendents}</b><span>Pendents</span></div>`;
+            document.getElementById('titol').textContent = 'Alumnes (' + c.total + ')';
+
+            const tbody = document.querySelector('#taula tbody');
+            tbody.innerHTML = '';
+            if (alumnes.length === 0) {
+                document.getElementById('taula').hidden = true;
+                document.getElementById('buida').hidden = false;
+                document.getElementById('buida').textContent = 'Encara no hi ha cap alumne amb fork. Quan facin fork apareixeran ací automàticament.';
+                return;
+            }
+            document.getElementById('taula').hidden = false;
+            document.getElementById('buida').hidden = true;
+            for (const a of alumnes) {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td><a href="${esc(a.url)}" target="_blank" rel="noopener"><strong>${esc(a.usuari)}</strong></a></td>
+                    <td>${esc(dataCurta(a.push))}</td>
+                    <td>${a.commit ? esc(a.commit.missatge) + '<br><small>' + esc(dataCurta(a.commit.data)) + '</small>' : '—'}</td>
+                    <td><span class="estat ${esc(a.estat)}">${esc(ETIQUETES[a.estat] || a.estat)}</span></td>
+                    <td>${a.execucio ? '<a href="' + esc(a.execucio.url) + '" target="_blank" rel="noopener">Veure execució</a>' : '—'}</td>`;
+                tbody.appendChild(tr);
+            }
+        }
+
+        document.getElementById('botoRefrescar').addEventListener('click', carregar);
+        carregar();
+    </script>
+</body>
+</html>

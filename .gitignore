@@ -1,0 +1,11 @@
+# Fitxers compilats de Java
+*.class
+
+# Fitxers del sistema
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+*.iml
+.vscode/

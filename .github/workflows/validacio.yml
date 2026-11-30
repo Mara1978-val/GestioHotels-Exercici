@@ -1,0 +1,23 @@
+# Compila el codi de l'alumne i executa les proves automàtiques.
+# Cada push al fork llança una execució: verd = codi correcte.
+name: Validació
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  proves:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtén el codi
+        uses: actions/checkout@v4
+
+      - name: Configura Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Executa les proves automàtiques
+        run: java tests/Proves.java
