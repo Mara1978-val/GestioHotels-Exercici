@@ -1,21 +1,5 @@
 {
-  "actualitzat": "2026-11-30T14:40:29.078Z",
+  "actualitzat": "2026-12-01T04:44:50.508Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
-  "alumnes": [
-    {
-      "usuari": "DAMprova",
-      "url": "https://github.com/DAMprova/GestioHotels-Exercici",
-      "push": "2026-11-30T14:39:07Z",
-      "commit": {
-        "data": "2026-11-30T14:39:06Z",
-        "missatge": "Prova: verificar el disparador de validació"
-      },
-      "estat": "passen",
-      "execucio": {
-        "url": "https://github.com/DAMprova/GestioHotels-Exercici/actions/runs/46441345356",
-        "data": "2026-11-30T14:39:22Z",
-        "conclisio": "success"
-      }
-    }
-  ]
+  "alumnes": []
 }
