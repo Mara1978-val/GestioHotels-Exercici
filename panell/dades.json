@@ -1,5 +1,17 @@
 {
-  "actualitzat": "2026-12-02T21:39:18.150Z",
+  "actualitzat": "2026-12-03T21:35:26.832Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
-  "alumnes": []
+  "alumnes": [
+    {
+      "usuari": "dimasDAM",
+      "url": "https://github.com/dimasDAM/GestioHotels-Exercici",
+      "push": "2026-12-02T21:39:19Z",
+      "commit": {
+        "data": "2026-12-02T21:39:18Z",
+        "missatge": "Actualitza el panell [skip ci]"
+      },
+      "estat": "sense-execucions",
+      "execucio": null
+    }
+  ]
 }
