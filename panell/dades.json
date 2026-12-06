@@ -1,19 +1,19 @@
 {
-  "actualitzat": "2026-12-06T12:00:17.302Z",
+  "actualitzat": "2026-12-06T20:36:50.040Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
       "usuari": "dimasDAM",
       "url": "https://github.com/dimasDAM/GestioHotels-Exercici",
-      "push": "2026-12-05T11:00:08Z",
+      "push": "2026-12-06T14:33:38Z",
       "commit": {
         "data": "2026-12-05T09:18:59Z",
         "missatge": "Fallos Sortir serveis"
       },
       "estat": "fallen",
       "execucio": {
-        "url": "https://github.com/dimasDAM/GestioHotels-Exercici/actions/runs/47512188676",
-        "data": "2026-12-05T11:00:50Z",
+        "url": "https://github.com/dimasDAM/GestioHotels-Exercici/actions/runs/47661573829",
+        "data": "2026-12-06T14:34:23Z",
         "conclisio": "failure"
       }
     }
