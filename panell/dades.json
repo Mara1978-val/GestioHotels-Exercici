@@ -1,7 +1,22 @@
 {
-  "actualitzat": "2026-12-08T03:34:08.340Z",
+  "actualitzat": "2026-12-08T15:33:39.665Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
+    {
+      "usuari": "davesqgal",
+      "url": "https://github.com/davesqgal/GestioHotels-Exercici",
+      "push": "2026-12-08T13:14:51Z",
+      "commit": {
+        "data": "2026-12-08T13:14:45Z",
+        "missatge": "Menu y opcio de sortir programada"
+      },
+      "estat": "fallen",
+      "execucio": {
+        "url": "https://github.com/davesqgal/GestioHotels-Exercici/actions/runs/48068074573",
+        "data": "2026-12-08T13:15:11Z",
+        "conclisio": "failure"
+      }
+    },
     {
       "usuari": "dimasDAM",
       "url": "https://github.com/dimasDAM/GestioHotels-Exercici",
@@ -20,7 +35,7 @@
     {
       "usuari": "PaPaiA-art",
       "url": "https://github.com/PaPaiA-art/GestioHotels-Exercici",
-      "push": "2026-12-08T01:36:12Z",
+      "push": "2026-12-08T15:27:45Z",
       "commit": {
         "data": "2026-12-07T13:36:54Z",
         "missatge": "Actualitza el panell [skip ci]"
