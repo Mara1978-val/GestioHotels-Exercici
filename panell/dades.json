@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-08T15:33:39.665Z",
+  "actualitzat": "2026-12-09T01:53:31.632Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
@@ -33,12 +33,23 @@
       }
     },
     {
+      "usuari": "orednas700",
+      "url": "https://github.com/orednas700/GestioHotels-Exercici",
+      "push": "2026-12-08T15:33:40Z",
+      "commit": {
+        "data": "2026-12-08T15:33:39Z",
+        "missatge": "Actualitza el panell [skip ci]"
+      },
+      "estat": "sense-execucions",
+      "execucio": null
+    },
+    {
       "usuari": "PaPaiA-art",
       "url": "https://github.com/PaPaiA-art/GestioHotels-Exercici",
-      "push": "2026-12-08T15:27:45Z",
+      "push": "2026-12-08T15:47:12Z",
       "commit": {
-        "data": "2026-12-07T13:36:54Z",
-        "missatge": "Actualitza el panell [skip ci]"
+        "data": "2026-12-08T15:45:46Z",
+        "missatge": "fix: exercici complet"
       },
       "estat": "sense-execucions",
       "execucio": null
