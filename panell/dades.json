@@ -1,20 +1,20 @@
 {
-  "actualitzat": "2026-12-10T05:45:15.793Z",
+  "actualitzat": "2026-12-10T22:54:22.571Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
       "usuari": "davesqgal",
       "url": "https://github.com/davesqgal/GestioHotels-Exercici",
-      "push": "2026-12-08T13:14:51Z",
+      "push": "2026-12-10T16:39:34Z",
       "commit": {
-        "data": "2026-12-08T13:14:45Z",
-        "missatge": "Menu y opcio de sortir programada"
+        "data": "2026-12-10T16:39:25Z",
+        "missatge": "Codi complet, pujat per a comprobar resultat."
       },
-      "estat": "fallen",
+      "estat": "passen",
       "execucio": {
-        "url": "https://github.com/davesqgal/GestioHotels-Exercici/actions/runs/48068074573",
-        "data": "2026-12-08T13:15:11Z",
-        "conclisio": "failure"
+        "url": "https://github.com/davesqgal/GestioHotels-Exercici/actions/runs/48595492063",
+        "data": "2026-12-10T16:39:51Z",
+        "conclisio": "success"
       }
     },
     {
@@ -33,6 +33,17 @@
       }
     },
     {
+      "usuari": "Mongargar",
+      "url": "https://github.com/Mongargar/GestioHotels-Exercici",
+      "push": "2026-12-10T05:45:16Z",
+      "commit": {
+        "data": "2026-12-10T05:45:15Z",
+        "missatge": "Actualitza el panell [skip ci]"
+      },
+      "estat": "sense-execucions",
+      "execucio": null
+    },
+    {
       "usuari": "orednas700",
       "url": "https://github.com/orednas700/GestioHotels-Exercici",
       "push": "2026-12-08T15:33:40Z",
@@ -46,13 +57,17 @@
     {
       "usuari": "PaPaiA-art",
       "url": "https://github.com/PaPaiA-art/GestioHotels-Exercici",
-      "push": "2026-12-08T15:47:12Z",
+      "push": "2026-12-10T12:22:46Z",
       "commit": {
-        "data": "2026-12-08T15:45:46Z",
-        "missatge": "fix: exercici complet"
+        "data": "2026-12-10T12:07:46Z",
+        "missatge": "Add validation section to README"
       },
-      "estat": "sense-execucions",
-      "execucio": null
+      "estat": "fallen",
+      "execucio": {
+        "url": "https://github.com/PaPaiA-art/GestioHotels-Exercici/actions/runs/48543876473",
+        "data": "2026-12-10T12:17:03Z",
+        "conclisio": "failure"
+      }
     }
   ]
 }
