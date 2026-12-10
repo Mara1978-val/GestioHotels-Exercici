@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-09T14:56:49.769Z",
+  "actualitzat": "2026-12-10T05:45:15.793Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
@@ -27,8 +27,8 @@
       },
       "estat": "passen",
       "execucio": {
-        "url": "https://github.com/dimasDAM/GestioHotels-Exercici/actions/runs/47824448885",
-        "data": "2026-12-07T12:52:04Z",
+        "url": "https://github.com/dimasDAM/GestioHotels-Exercici/actions/runs/48357531598",
+        "data": "2026-12-09T17:07:07Z",
         "conclisio": "success"
       }
     },
