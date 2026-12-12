@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-11T12:04:29.667Z",
+  "actualitzat": "2026-12-12T05:54:36.536Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
@@ -16,6 +16,17 @@
         "data": "2026-12-10T16:39:51Z",
         "conclisio": "success"
       }
+    },
+    {
+      "usuari": "dicaro1980",
+      "url": "https://github.com/dicaro1980/GestioHotels-Exercici",
+      "push": "2026-12-11T12:04:30Z",
+      "commit": {
+        "data": "2026-12-11T12:04:29Z",
+        "missatge": "Actualitza el panell [skip ci]"
+      },
+      "estat": "sense-execucions",
+      "execucio": null
     },
     {
       "usuari": "dimasDAM",
@@ -50,6 +61,17 @@
       "commit": {
         "data": "2026-12-08T15:33:39Z",
         "missatge": "Actualitza el panell [skip ci]"
+      },
+      "estat": "sense-execucions",
+      "execucio": null
+    },
+    {
+      "usuari": "pacasne",
+      "url": "https://github.com/pacasne/GestioHotels-Exercici",
+      "push": "2026-12-12T01:10:37Z",
+      "commit": {
+        "data": "2026-12-11T19:32:54Z",
+        "missatge": "Añadidas constantes y creacion scanner"
       },
       "estat": "sense-execucions",
       "execucio": null
