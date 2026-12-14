@@ -1,20 +1,35 @@
 {
-  "actualitzat": "2026-12-13T10:00:00.635Z",
+  "actualitzat": "2026-12-14T01:57:29.514Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
       "usuari": "btorrelles",
       "url": "https://github.com/btorrelles/GestioHotels-Exercici",
-      "push": "2026-12-13T07:56:21Z",
+      "push": "2026-12-13T10:43:43Z",
       "commit": {
-        "data": "2026-12-13T07:56:08Z",
+        "data": "2026-12-13T10:43:33Z",
         "missatge": "Implementa la gestió de reserves"
       },
       "estat": "fallen",
       "execucio": {
-        "url": "https://github.com/btorrelles/GestioHotels-Exercici/actions/runs/49084514238",
-        "data": "2026-12-13T07:58:38Z",
+        "url": "https://github.com/btorrelles/GestioHotels-Exercici/actions/runs/49099807615",
+        "data": "2026-12-13T10:44:28Z",
         "conclisio": "failure"
+      }
+    },
+    {
+      "usuari": "cgrau02",
+      "url": "https://github.com/cgrau02/GestioHotels-Exercici",
+      "push": "2026-12-13T11:25:13Z",
+      "commit": {
+        "data": "2026-12-13T11:25:07Z",
+        "missatge": "hecho"
+      },
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/cgrau02/GestioHotels-Exercici/actions/runs/49103745189",
+        "data": "2026-12-13T11:26:34Z",
+        "conclisio": "success"
       }
     },
     {
@@ -57,6 +72,43 @@
         "data": "2026-12-09T17:07:07Z",
         "conclisio": "success"
       }
+    },
+    {
+      "usuari": "JorgeCarrascoBravo",
+      "url": "https://github.com/JorgeCarrascoBravo/GestioHotels-Exercici",
+      "push": "2026-12-13T10:00:01Z",
+      "commit": {
+        "data": "2026-12-13T10:00:00Z",
+        "missatge": "Actualitza el panell [skip ci]"
+      },
+      "estat": "sense-execucions",
+      "execucio": null
+    },
+    {
+      "usuari": "JoseTomAzn",
+      "url": "https://github.com/JoseTomAzn/GestioHotels-Exercici",
+      "push": "2026-12-14T01:20:54Z",
+      "commit": {
+        "data": "2026-12-13T10:00:00Z",
+        "missatge": "Actualitza el panell [skip ci]"
+      },
+      "estat": "fallen",
+      "execucio": {
+        "url": "https://github.com/JoseTomAzn/GestioHotels-Exercici/actions/runs/49194112234",
+        "data": "2026-12-14T01:48:30Z",
+        "conclisio": "failure"
+      }
+    },
+    {
+      "usuari": "juan-carlos-canelas",
+      "url": "https://github.com/juan-carlos-canelas/GestioHotels-Exercici",
+      "push": "2026-12-13T10:00:01Z",
+      "commit": {
+        "data": "2026-12-13T10:00:00Z",
+        "missatge": "Actualitza el panell [skip ci]"
+      },
+      "estat": "sense-execucions",
+      "execucio": null
     },
     {
       "usuari": "Mongargar",
