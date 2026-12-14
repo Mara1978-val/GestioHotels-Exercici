@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-14T01:57:29.514Z",
+  "actualitzat": "2026-12-14T17:31:47.966Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
@@ -50,13 +50,17 @@
     {
       "usuari": "dicaro1980",
       "url": "https://github.com/dicaro1980/GestioHotels-Exercici",
-      "push": "2026-12-11T12:04:30Z",
+      "push": "2026-12-14T17:22:10Z",
       "commit": {
-        "data": "2026-12-11T12:04:29Z",
-        "missatge": "Actualitza el panell [skip ci]"
+        "data": "2026-12-14T17:21:50Z",
+        "missatge": "Implementa la gestió de reserves"
       },
-      "estat": "sense-execucions",
-      "execucio": null
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/dicaro1980/GestioHotels-Exercici/actions/runs/49347582729",
+        "data": "2026-12-14T17:26:13Z",
+        "conclisio": "success"
+      }
     },
     {
       "usuari": "dimasDAM",
@@ -87,28 +91,32 @@
     {
       "usuari": "JoseTomAzn",
       "url": "https://github.com/JoseTomAzn/GestioHotels-Exercici",
-      "push": "2026-12-14T01:20:54Z",
+      "push": "2026-12-14T11:48:50Z",
       "commit": {
-        "data": "2026-12-13T10:00:00Z",
-        "missatge": "Actualitza el panell [skip ci]"
+        "data": "2026-12-14T11:48:23Z",
+        "missatge": "si no hi ha reserves d'un tipus el programa ara informa + test de si funciona el push"
       },
       "estat": "fallen",
       "execucio": {
-        "url": "https://github.com/JoseTomAzn/GestioHotels-Exercici/actions/runs/49194112234",
-        "data": "2026-12-14T01:48:30Z",
+        "url": "https://github.com/JoseTomAzn/GestioHotels-Exercici/actions/runs/49279309775",
+        "data": "2026-12-14T11:49:34Z",
         "conclisio": "failure"
       }
     },
     {
       "usuari": "juan-carlos-canelas",
       "url": "https://github.com/juan-carlos-canelas/GestioHotels-Exercici",
-      "push": "2026-12-13T10:00:01Z",
+      "push": "2026-12-14T09:22:59Z",
       "commit": {
-        "data": "2026-12-13T10:00:00Z",
-        "missatge": "Actualitza el panell [skip ci]"
+        "data": "2026-12-14T09:21:35Z",
+        "missatge": "agregar estructuras de datos y el menu"
       },
-      "estat": "sense-execucions",
-      "execucio": null
+      "estat": "fallen",
+      "execucio": {
+        "url": "https://github.com/juan-carlos-canelas/GestioHotels-Exercici/actions/runs/49253568324",
+        "data": "2026-12-14T09:23:18Z",
+        "conclisio": "failure"
+      }
     },
     {
       "usuari": "Mongargar",
