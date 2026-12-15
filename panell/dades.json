@@ -1,7 +1,22 @@
 {
-  "actualitzat": "2026-12-14T17:31:47.966Z",
+  "actualitzat": "2026-12-15T13:59:43.599Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
+    {
+      "usuari": "anjimram",
+      "url": "https://github.com/anjimram/GestioHotels-Exercici",
+      "push": "2026-12-14T22:16:31Z",
+      "commit": {
+        "data": "2026-12-14T22:16:22Z",
+        "missatge": "version 1.3 - Anyadida paraula 'de' en el resultat per pantalla del codi de reserva en la funció consultarDadesReserva."
+      },
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/anjimram/GestioHotels-Exercici/actions/runs/49406698206",
+        "data": "2026-12-14T22:16:53Z",
+        "conclisio": "success"
+      }
+    },
     {
       "usuari": "btorrelles",
       "url": "https://github.com/btorrelles/GestioHotels-Exercici",
@@ -57,8 +72,8 @@
       },
       "estat": "passen",
       "execucio": {
-        "url": "https://github.com/dicaro1980/GestioHotels-Exercici/actions/runs/49347582729",
-        "data": "2026-12-14T17:26:13Z",
+        "url": "https://github.com/dicaro1980/GestioHotels-Exercici/actions/runs/49350152862",
+        "data": "2026-12-14T17:38:30Z",
         "conclisio": "success"
       }
     },
@@ -78,6 +93,21 @@
       }
     },
     {
+      "usuari": "FRanGI81",
+      "url": "https://github.com/FRanGI81/GestioHotels-Exercici",
+      "push": "2026-12-15T13:45:30Z",
+      "commit": {
+        "data": "2026-12-15T13:44:52Z",
+        "missatge": "Implementa consulta de reserves i cerca recursiva per tipus de reserves"
+      },
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/FRanGI81/GestioHotels-Exercici/actions/runs/49556133340",
+        "data": "2026-12-15T13:54:04Z",
+        "conclisio": "success"
+      }
+    },
+    {
       "usuari": "JorgeCarrascoBravo",
       "url": "https://github.com/JorgeCarrascoBravo/GestioHotels-Exercici",
       "push": "2026-12-13T10:00:01Z",
@@ -91,40 +121,77 @@
     {
       "usuari": "JoseTomAzn",
       "url": "https://github.com/JoseTomAzn/GestioHotels-Exercici",
-      "push": "2026-12-14T11:48:50Z",
+      "push": "2026-12-15T08:26:36Z",
       "commit": {
-        "data": "2026-12-14T11:48:23Z",
-        "missatge": "si no hi ha reserves d'un tipus el programa ara informa + test de si funciona el push"
+        "data": "2026-12-15T08:26:29Z",
+        "missatge": "ultims canvis als textos ara si que si"
       },
-      "estat": "fallen",
+      "estat": "passen",
       "execucio": {
-        "url": "https://github.com/JoseTomAzn/GestioHotels-Exercici/actions/runs/49279309775",
-        "data": "2026-12-14T11:49:34Z",
-        "conclisio": "failure"
+        "url": "https://github.com/JoseTomAzn/GestioHotels-Exercici/actions/runs/49497389283",
+        "data": "2026-12-15T08:26:48Z",
+        "conclisio": "success"
       }
     },
     {
       "usuari": "juan-carlos-canelas",
       "url": "https://github.com/juan-carlos-canelas/GestioHotels-Exercici",
-      "push": "2026-12-14T09:22:59Z",
+      "push": "2026-12-15T07:11:26Z",
       "commit": {
-        "data": "2026-12-14T09:21:35Z",
-        "missatge": "agregar estructuras de datos y el menu"
+        "data": "2026-12-15T07:11:04Z",
+        "missatge": "Añadi liberacion y demas metodos restantes"
       },
-      "estat": "fallen",
+      "estat": "passen",
       "execucio": {
-        "url": "https://github.com/juan-carlos-canelas/GestioHotels-Exercici/actions/runs/49253568324",
-        "data": "2026-12-14T09:23:18Z",
-        "conclisio": "failure"
+        "url": "https://github.com/juan-carlos-canelas/GestioHotels-Exercici/actions/runs/49485756570",
+        "data": "2026-12-15T07:11:46Z",
+        "conclisio": "success"
+      }
+    },
+    {
+      "usuari": "jupaerbo",
+      "url": "https://github.com/jupaerbo/GestioHotels-Exercici",
+      "push": "2026-12-15T11:35:00Z",
+      "commit": {
+        "data": "2026-12-15T11:34:44Z",
+        "missatge": "Implementa consultes de reserva per codi i per tipus"
+      },
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/jupaerbo/GestioHotels-Exercici/actions/runs/49530730430",
+        "data": "2026-12-15T11:35:25Z",
+        "conclisio": "success"
       }
     },
     {
       "usuari": "Mongargar",
       "url": "https://github.com/Mongargar/GestioHotels-Exercici",
-      "push": "2026-12-10T05:45:16Z",
+      "push": "2026-12-14T19:54:53Z",
       "commit": {
-        "data": "2026-12-10T05:45:15Z",
+        "data": "2026-12-14T17:31:47Z",
         "missatge": "Actualitza el panell [skip ci]"
+      },
+      "estat": "sense-execucions",
+      "execucio": null
+    },
+    {
+      "usuari": "nasela4",
+      "url": "https://github.com/nasela4/GestioHotels-Exercici",
+      "push": "2026-12-14T17:31:48Z",
+      "commit": {
+        "data": "2026-12-14T17:31:47Z",
+        "missatge": "Actualitza el panell [skip ci]"
+      },
+      "estat": "sense-execucions",
+      "execucio": null
+    },
+    {
+      "usuari": "niro-droid",
+      "url": "https://github.com/niro-droid/GestioHotels-Exercici",
+      "push": "2026-12-14T18:54:57Z",
+      "commit": {
+        "data": "2026-12-14T18:50:16Z",
+        "missatge": "Implementacio del menu, disponibilitat i reserves"
       },
       "estat": "sense-execucions",
       "execucio": null
