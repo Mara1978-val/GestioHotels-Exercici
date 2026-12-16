@@ -1,19 +1,34 @@
 {
-  "actualitzat": "2026-12-15T13:59:43.599Z",
+  "actualitzat": "2026-12-16T06:59:01.924Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
       "usuari": "anjimram",
       "url": "https://github.com/anjimram/GestioHotels-Exercici",
-      "push": "2026-12-14T22:16:31Z",
+      "push": "2026-12-15T17:56:52Z",
       "commit": {
-        "data": "2026-12-14T22:16:22Z",
-        "missatge": "version 1.3 - Anyadida paraula 'de' en el resultat per pantalla del codi de reserva en la funció consultarDadesReserva."
+        "data": "2026-12-15T17:56:42Z",
+        "missatge": "version 1.6 - afegit autor"
       },
       "estat": "passen",
       "execucio": {
-        "url": "https://github.com/anjimram/GestioHotels-Exercici/actions/runs/49406698206",
-        "data": "2026-12-14T22:16:53Z",
+        "url": "https://github.com/anjimram/GestioHotels-Exercici/actions/runs/49608744153",
+        "data": "2026-12-15T17:57:12Z",
+        "conclisio": "success"
+      }
+    },
+    {
+      "usuari": "Blackksmith",
+      "url": "https://github.com/Blackksmith/GestioHotels-Exercici",
+      "push": "2026-12-15T22:22:20Z",
+      "commit": {
+        "data": "2026-12-15T22:22:08Z",
+        "missatge": "Update GestioReservesHotel.java"
+      },
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/Blackksmith/GestioHotels-Exercici/actions/runs/49663014200",
+        "data": "2026-12-15T22:26:28Z",
         "conclisio": "success"
       }
     },
@@ -110,13 +125,32 @@
     {
       "usuari": "JorgeCarrascoBravo",
       "url": "https://github.com/JorgeCarrascoBravo/GestioHotels-Exercici",
-      "push": "2026-12-13T10:00:01Z",
+      "push": "2026-12-15T16:17:00Z",
       "commit": {
-        "data": "2026-12-13T10:00:00Z",
-        "missatge": "Actualitza el panell [skip ci]"
+        "data": "2026-12-15T16:09:44Z",
+        "missatge": "Implementada la gestion de reservas del hotel y superadas las 10 pruebas automaticas"
       },
-      "estat": "sense-execucions",
-      "execucio": null
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/JorgeCarrascoBravo/GestioHotels-Exercici/actions/runs/49591179865",
+        "data": "2026-12-15T16:35:39Z",
+        "conclisio": "success"
+      }
+    },
+    {
+      "usuari": "jorgegarciaceedcv",
+      "url": "https://github.com/jorgegarciaceedcv/GestioHotels-Exercici",
+      "push": "2026-12-15T21:52:39Z",
+      "commit": {
+        "data": "2026-12-15T21:52:28Z",
+        "missatge": "Pareix que el codi de reserva es genera al principi, però fins que no termina la condició no es crea, necessita estar al final y por això donaba error."
+      },
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/jorgegarciaceedcv/GestioHotels-Exercici/actions/runs/49656690077",
+        "data": "2026-12-15T21:53:30Z",
+        "conclisio": "success"
+      }
     },
     {
       "usuari": "JoseTomAzn",
@@ -166,57 +200,77 @@
     {
       "usuari": "Mongargar",
       "url": "https://github.com/Mongargar/GestioHotels-Exercici",
-      "push": "2026-12-14T19:54:53Z",
+      "push": "2026-12-15T15:13:30Z",
       "commit": {
-        "data": "2026-12-14T17:31:47Z",
-        "missatge": "Actualitza el panell [skip ci]"
+        "data": "2026-12-15T15:12:23Z",
+        "missatge": "Implementar Gestión reservas de hotel"
       },
-      "estat": "sense-execucions",
-      "execucio": null
+      "estat": "fallen",
+      "execucio": {
+        "url": "https://github.com/Mongargar/GestioHotels-Exercici/actions/runs/49573934637",
+        "data": "2026-12-15T15:18:38Z",
+        "conclisio": "failure"
+      }
     },
     {
       "usuari": "nasela4",
       "url": "https://github.com/nasela4/GestioHotels-Exercici",
-      "push": "2026-12-14T17:31:48Z",
+      "push": "2026-12-15T22:41:30Z",
       "commit": {
-        "data": "2026-12-14T17:31:47Z",
-        "missatge": "Actualitza el panell [skip ci]"
+        "data": "2026-12-15T22:41:30Z",
+        "missatge": "codi de reserva"
       },
-      "estat": "sense-execucions",
-      "execucio": null
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/nasela4/GestioHotels-Exercici/actions/runs/49665848966",
+        "data": "2026-12-15T22:41:44Z",
+        "conclisio": "success"
+      }
     },
     {
       "usuari": "niro-droid",
       "url": "https://github.com/niro-droid/GestioHotels-Exercici",
-      "push": "2026-12-14T18:54:57Z",
+      "push": "2026-12-15T18:01:18Z",
       "commit": {
-        "data": "2026-12-14T18:50:16Z",
-        "missatge": "Implementacio del menu, disponibilitat i reserves"
+        "data": "2026-12-15T18:01:10Z",
+        "missatge": "Completa la gestio de reserves i supera les 10 proves"
       },
-      "estat": "sense-execucions",
-      "execucio": null
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/niro-droid/GestioHotels-Exercici/actions/runs/49610615135",
+        "data": "2026-12-15T18:06:10Z",
+        "conclisio": "success"
+      }
     },
     {
       "usuari": "orednas700",
       "url": "https://github.com/orednas700/GestioHotels-Exercici",
-      "push": "2026-12-08T15:33:40Z",
+      "push": "2026-12-15T21:58:17Z",
       "commit": {
-        "data": "2026-12-08T15:33:39Z",
-        "missatge": "Actualitza el panell [skip ci]"
+        "data": "2026-12-15T21:57:40Z",
+        "missatge": "Implementa la gestió completa de reserves d'hotel"
       },
-      "estat": "sense-execucions",
-      "execucio": null
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/orednas700/GestioHotels-Exercici/actions/runs/49657945314",
+        "data": "2026-12-15T22:00:08Z",
+        "conclisio": "success"
+      }
     },
     {
       "usuari": "pacasne",
       "url": "https://github.com/pacasne/GestioHotels-Exercici",
-      "push": "2026-12-12T01:10:37Z",
+      "push": "2026-12-15T21:05:43Z",
       "commit": {
-        "data": "2026-12-11T19:32:54Z",
-        "missatge": "Añadidas constantes y creacion scanner"
+        "data": "2026-12-15T20:56:37Z",
+        "missatge": "Añadida la consulta de reservas por tipo de habitación"
       },
-      "estat": "sense-execucions",
-      "execucio": null
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/pacasne/GestioHotels-Exercici/actions/runs/49647274360",
+        "data": "2026-12-15T21:05:58Z",
+        "conclisio": "success"
+      }
     },
     {
       "usuari": "PaPaiA-art",
