@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-17T22:50:25.605Z",
+  "actualitzat": "2026-12-18T02:24:12.928Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
@@ -280,12 +280,8 @@
         "data": "2026-12-10T12:07:46Z",
         "missatge": "Add validation section to README"
       },
-      "estat": "fallen",
-      "execucio": {
-        "url": "https://github.com/PaPaiA-art/GestioHotels-Exercici/actions/runs/48543876473",
-        "data": "2026-12-10T12:17:03Z",
-        "conclisio": "failure"
-      }
+      "estat": "sense-execucions",
+      "execucio": null
     }
   ]
 }
