@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-19T13:17:26.738Z",
+  "actualitzat": "2026-12-19T18:29:13.659Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
@@ -141,12 +141,8 @@
         "data": "2026-12-15T21:52:28Z",
         "missatge": "Pareix que el codi de reserva es genera al principi, però fins que no termina la condició no es crea, necessita estar al final y por això donaba error."
       },
-      "estat": "passen",
-      "execucio": {
-        "url": "https://github.com/jorgegarciaceedcv/GestioHotels-Exercici/actions/runs/49656690077",
-        "data": "2026-12-15T21:53:30Z",
-        "conclisio": "success"
-      }
+      "estat": "sense-execucions",
+      "execucio": null
     },
     {
       "usuari": "JoseTomAzn",
@@ -261,12 +257,8 @@
         "data": "2026-12-15T20:56:37Z",
         "missatge": "Añadida la consulta de reservas por tipo de habitación"
       },
-      "estat": "passen",
-      "execucio": {
-        "url": "https://github.com/pacasne/GestioHotels-Exercici/actions/runs/49647274360",
-        "data": "2026-12-15T21:05:58Z",
-        "conclisio": "success"
-      }
+      "estat": "sense-execucions",
+      "execucio": null
     },
     {
       "usuari": "PaPaiA-art",
