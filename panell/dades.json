@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-19T18:29:13.659Z",
+  "actualitzat": "2026-12-19T22:13:10.622Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
@@ -10,12 +10,8 @@
         "data": "2026-12-15T17:56:42Z",
         "missatge": "version 1.6 - afegit autor"
       },
-      "estat": "passen",
-      "execucio": {
-        "url": "https://github.com/anjimram/GestioHotels-Exercici/actions/runs/49608744153",
-        "data": "2026-12-15T17:57:12Z",
-        "conclisio": "success"
-      }
+      "estat": "sense-execucions",
+      "execucio": null
     },
     {
       "usuari": "Blackksmith",
