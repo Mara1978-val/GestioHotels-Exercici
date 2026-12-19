@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-18T21:10:06.382Z",
+  "actualitzat": "2026-12-19T00:34:11.015Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
@@ -40,12 +40,8 @@
         "data": "2026-12-13T10:43:33Z",
         "missatge": "Implementa la gestió de reserves"
       },
-      "estat": "fallen",
-      "execucio": {
-        "url": "https://github.com/btorrelles/GestioHotels-Exercici/actions/runs/49099807615",
-        "data": "2026-12-13T10:44:28Z",
-        "conclisio": "failure"
-      }
+      "estat": "sense-execucions",
+      "execucio": null
     },
     {
       "usuari": "cgrau02",
