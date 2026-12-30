@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-30T16:12:27.912Z",
+  "actualitzat": "2026-12-30T22:10:34.383Z",
   "plantilla": "https://github.com/Mara1978-val/GestioHotels-Exercici",
   "alumnes": [
     {
@@ -12,6 +12,21 @@
       },
       "estat": "sense-execucions",
       "execucio": null
+    },
+    {
+      "usuari": "Bachir-20",
+      "url": "https://github.com/Bachir-20/GestioHotels-Exercici",
+      "push": "2026-12-15T18:01:18Z",
+      "commit": {
+        "data": "2026-12-15T18:01:10Z",
+        "missatge": "Completa la gestio de reserves i supera les 10 proves"
+      },
+      "estat": "passen",
+      "execucio": {
+        "url": "https://github.com/Bachir-20/GestioHotels-Exercici/actions/runs/49610615135",
+        "data": "2026-12-15T18:06:10Z",
+        "conclisio": "success"
+      }
     },
     {
       "usuari": "Blackksmith",
@@ -212,21 +227,6 @@
       "execucio": {
         "url": "https://github.com/nasela4/GestioHotels-Exercici/actions/runs/49665848966",
         "data": "2026-12-15T22:41:44Z",
-        "conclisio": "success"
-      }
-    },
-    {
-      "usuari": "niro-droid",
-      "url": "https://github.com/niro-droid/GestioHotels-Exercici",
-      "push": "2026-12-15T18:01:18Z",
-      "commit": {
-        "data": "2026-12-15T18:01:10Z",
-        "missatge": "Completa la gestio de reserves i supera les 10 proves"
-      },
-      "estat": "passen",
-      "execucio": {
-        "url": "https://github.com/niro-droid/GestioHotels-Exercici/actions/runs/49610615135",
-        "data": "2026-12-15T18:06:10Z",
         "conclisio": "success"
       }
     },
